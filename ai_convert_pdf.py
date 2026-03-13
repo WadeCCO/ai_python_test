@@ -72,7 +72,7 @@ def generate_report(data):
 
 {json.dumps(data, ensure_ascii=False, indent=2)}
 
-請生成一份完整分析報告，包含：
+請生成一份完整分析報告分別中文版本和英文版本，包含：
 
 1. 關卡資訊
 2. 積分分析
